@@ -1,0 +1,102 @@
+body {
+    background-color: hsl(30, 54%, 90%);
+    font-family: 'Outfit', sans-serif;
+    color: hsl(30, 10%, 34%);
+}
+
+h1,
+h2 {
+    font-family: 'Young Serif', serif;
+}
+
+h1 {
+    color: black;
+}
+
+h2 {
+    color: hsl(14, 45%, 36%);
+}
+
+h3 {
+    color: hsl(332, 51%, 32%);
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px 50px;
+    background-color: white;
+    border-radius: 30px;
+}
+
+.preparation {
+    background-color: hsl(330, 100%, 98%);
+    border-radius: 10px;
+    padding: 5px 25px;
+}
+
+img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+footer {
+    text-align: center;
+}
+
+hr {
+    color: rgb(250, 245, 245);
+    width: 100%;
+}
+
+ol li,
+ul li {
+    margin-bottom: 1rem;
+}
+
+.nutrition-table {
+    width: 100%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    margin-top: 1rem;
+    font-size: 16px;
+}
+
+.nutrition-table td {
+    padding: 12px 150px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+
+.nutrition-table td strong {
+    color: hsl(14, 45%, 36%);
+}
+
+table {
+    width: 100%;
+}
+
+@media (max-width: 768px) {
+    .nutrition-table td {
+        padding: 6px 20px;
+    }
+
+    img {
+        width: 100%;
+        height: auto;
+        border-radius: 0px;
+    }
+
+    .container {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        background-color: white;
+        border-radius: 0%;
+    }
+
+    .mobile {
+        padding: 20px;
+    }
+}
